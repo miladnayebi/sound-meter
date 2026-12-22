@@ -1,0 +1,14 @@
+{
+ "schema_version": 1,
+ "timeout_seconds": 60,
+ "steps": [
+  {
+   "action": "wait",
+   "frames": 60
+  },
+  {
+   "action": "screenshot",
+   "file": "loud.png"
+  }
+ ]
+}

@@ -1,0 +1,175 @@
+{
+ "schema_version": 1,
+ "timeout_seconds": 120,
+ "steps": [
+  {
+   "action": "wait",
+   "frames": 40
+  },
+  {
+   "action": "screenshot",
+   "file": "01-live.png"
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 200,
+   "callbacks": [
+    "reset_stats"
+   ]
+  },
+  {
+   "action": "wait",
+   "frames": 10
+  },
+  {
+   "action": "drag",
+   "x1": 420,
+   "y1": 250,
+   "x2": 60,
+   "y2": 250
+  },
+  {
+   "action": "wait",
+   "frames": 40
+  },
+  {
+   "action": "screenshot",
+   "file": "02-history.png"
+  },
+  {
+   "action": "drag",
+   "x1": 60,
+   "y1": 250,
+   "x2": 420,
+   "y2": 250
+  },
+  {
+   "action": "wait",
+   "frames": 40
+  },
+  {
+   "action": "drag",
+   "x1": 240,
+   "y1": 470,
+   "x2": 240,
+   "y2": 150
+  },
+  {
+   "action": "wait",
+   "frames": 40
+  },
+  {
+   "action": "screenshot",
+   "file": "03-settings.png"
+  },
+  {
+   "action": "tap",
+   "x": 292,
+   "y": 135,
+   "callbacks": [
+    "warn_down"
+   ]
+  },
+  {
+   "action": "tap",
+   "x": 412,
+   "y": 135,
+   "callbacks": [
+    "warn_up"
+   ]
+  },
+  {
+   "action": "tap",
+   "x": 412,
+   "y": 135,
+   "callbacks": [
+    "warn_up"
+   ]
+  },
+  {
+   "action": "expect_visible",
+   "name": "vibrate_on",
+   "visible": true
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 210,
+   "callbacks": [
+    "vibrate_toggle"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "vibrate_off",
+   "visible": true,
+   "max_frames": 30
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 210,
+   "callbacks": [
+    "vibrate_toggle"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "vibrate_on",
+   "visible": true,
+   "max_frames": 30
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 290,
+   "callbacks": [
+    "rotate_toggle"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "rotate_off",
+   "visible": true,
+   "max_frames": 30
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 368,
+   "callbacks": [
+    "dim_toggle"
+   ]
+  },
+  {
+   "action": "wait_visible",
+   "name": "dim_off",
+   "visible": true,
+   "max_frames": 30
+  },
+  {
+   "action": "screenshot",
+   "file": "04-settings-changed.png"
+  },
+  {
+   "action": "tap",
+   "x": 240,
+   "y": 440,
+   "callbacks": []
+  },
+  {
+   "action": "wait",
+   "frames": 40
+  },
+  {
+   "action": "expect_visible",
+   "name": "settings",
+   "visible": false
+  },
+  {
+   "action": "screenshot",
+   "file": "05-closed.png"
+  }
+ ]
+}
