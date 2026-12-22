@@ -1,0 +1,32 @@
+{
+  "schema": "mosaico-ideas/project-release/1",
+  "project": {
+    "title": "Sound Meter",
+    "content_type": "software",
+    "category_id": 30,
+    "tags": ["sound", "noise", "decibel", "meter", "microphone", "tool"]
+  },
+  "firmware": "build/sound_meter-system-update.irisfw",
+  "website": {
+    "readme": "release/website/readme.md",
+    "changelog": "release/website/changelog.md",
+    "covers": ["release/website/cover.png"]
+  },
+  "device": {
+    "default_locale": "en",
+    "presentations": {
+      "zh-CN": {
+        "name": "点阵分贝仪",
+        "description": "用板载麦克风测量周围有多吵，单位 dB(A)。环形点阵显示当前音量和峰值，记录最大值、平均值和最近 2 分钟，超过警告音量时变橙色并可振动提醒。",
+        "font": "release/assets/fonts/NotoSansSC-subset.otf",
+        "icon": "release/assets/icon.png"
+      },
+      "en": {
+        "name": "Sound Meter",
+        "description": "How loud is it around you, in dB(A), from the board's microphone. A ring of dots shows the level and peak, with max, average and the last 2 minutes. Turns orange and can buzz when it gets too loud.",
+        "font": "release/assets/fonts/NotoSansSC-subset.otf",
+        "icon": "release/assets/icon.png"
+      }
+    }
+  }
+}
